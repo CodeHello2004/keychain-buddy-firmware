@@ -1,0 +1,17 @@
+{
+  "name": "Keychain Buddy 2",
+  "version": "0.2.19",
+  "new_install_prompt_erase": false,
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "chipFamily": "ESP32-C3",
+      "parts": [
+        {
+          "path": "keychain-buddy-2-v0.2.19-fresh.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
